@@ -24,11 +24,11 @@ Wanneer dit klaar is, kun je de applicatie starten met behulp van:
 npm run dev
 ```
 
-Open http://localhost:5173/ om de pagina in de browser te bekijken. Begin met het maken van wijzigingen in `src/App.jsx`.
+Open http://localhost:5173/ om de pagina in de browser te bekijken. Begin met het maken van wijzigingen in `src/Button.jsx`.
 
 ## Hoe je deze opdracht gaat maken
 * Je hoeft zelf geen styling toe te voegen aan de applicatie, die verschijnt vanzelf.
-* We volgen telkens het format waarin je de elementen eerst meerdere keren herhalend uitschrijft in `App.jsx` en er dáárna een component van maakt.
+* We volgen telkens het format waarin je de elementen eerst meerdere keren herhalend uitschrijft in `Button.jsx` en er dáárna een component van maakt.
 
 ## Stappenplan
 ### Buttons
